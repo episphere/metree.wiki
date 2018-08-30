@@ -2,13 +2,13 @@ Welcome to the metree wiki!
 
 ### Done:
 
-* check on public link (Lori)
-* create public github rep (Jonas)
-* expose link to progressive web app, PWA (Jonas)
+* (Lori) check on public link: ok
+* (Jonas) create public github rep: https://github.com/episphere/metree
+* (Jonas) expose link to progressive web app, PWA: https://episphere.github.io/metree
 
 ### ToDo:
 
-* expose API endpoint (Pete)
-* code service workers (Jonas)
+* (Pete) expose API endpoint 
+* (Jonas) code PWA service workers
 * ...
 
